@@ -1,0 +1,43 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.products {
+  display: grid;
+  margin: 20px;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 0;
+}
+.product__single {
+  height: 150px;
+  padding: 20px;
+  background-color: rgb(220, 220, 220);
+  text-align: center;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid grey;
+}
+
+.product__single > img {
+  height: 100px;
+  width: 95%;
+  object-fit: cover;
+  margin-bottom: 3px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  margin: 20px;
+}
+
+.pagination > span {
+  padding: 15px 20px;
+  border: 1px solid grey;
+  cursor: pointer;
+}
+.pagination__selected {
+  background-color: rgb(220, 220, 220);
+}
